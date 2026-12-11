@@ -109,6 +109,7 @@ There are many resources available on the web, including from the [University of
 7. After grading, registered for the defense date.
 8. Prepared a short presentation (max. 10 mins) about thesis, to be presented during defense (coordinate with Mitja)
 9. Prepared a debriefing document, describing location of resources created during thesis projects (e.g. data, isolates, strains, extracts)
+10. Were removed from ZdoucLab GitHub, Nanodash Space, and had their labbook archived. Were moved to "Alumni" on the ZdoucLab website
 
 ## Thesis Writing
 
