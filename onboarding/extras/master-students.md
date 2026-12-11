@@ -54,7 +54,7 @@ Specifically for **dry-lab** projects:
 
 - Prepared project proposal/exposé, shared with Mitja, received feedback and approval.
 - Filled in [Data Management Plan](data_management_plan.md).
-- Registered the topic with the [Study office](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/masterstudium/masterarbeit/anmeldung-des-themas/) and received approval (only for University of Vienna students).
+- Registered the topic with the [Study office](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/master-pharmazie) and received approval (only for University of Vienna students).
 
 ## Project timeline
 
@@ -102,10 +102,10 @@ There are many resources available on the web, including from the [University of
 
 1. Sent thesis draft to Mitja until agreed-upon deadline
 2. Received feedback on thesis draft, incorporated it
-3. Formatted master thesis following the [formal guidelines](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/masterstudium/masterarbeit/formvorschriften/)
+3. Formatted master thesis following the [formal guidelines](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/master-pharmazie)
 4. Prepared final thesis document pdf
-5. Passed the [plagiarism check](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/masterstudium/masterarbeit/plagiatspruefung/)
-6. Submitted thesis for [examination](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/masterstudium/masterarbeit/einreichung-der-arbeit/), keeping to the described deadlines.
+5. Passed the [plagiarism check](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/master-pharmazie)
+6. Submitted thesis for [examination](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/master-pharmazie), keeping to the described deadlines.
 7. After grading, registered for the defense date.
 8. Prepared a short presentation (max. 10 mins) about thesis, to be presented during defense (coordinate with Mitja)
 9. Prepared a debriefing document, describing location of resources created during thesis projects (e.g. data, isolates, strains, extracts)
