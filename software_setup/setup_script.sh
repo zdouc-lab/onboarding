@@ -6,6 +6,7 @@ MZMINE="https://github.com/mzmine/mzmine/releases/download/v4.9.0/mzmine_4.9.0_a
 UV="https://astral.sh/uv/install.sh"
 CYTOSCAPE="https://github.com/cytoscape/cytoscape/releases/download/3.10.4/Cytoscape_3_10_4_unix.sh"
 DOCKER="https://get.docker.com/"
+ALIVIEW="https://ormbunkar.se/aliview/downloads/linux/AliView-1.33-linux-x86_64.run"
 
 
 if [[ $EUID -ne 0 ]]; then
@@ -78,3 +79,9 @@ sh /opt/cytoscape.sh -q
 echo "##########################################"
 echo "Installing Pycharm via Flatpak"
 snap install pycharm --classic
+
+echo "##########################################"
+echo "Installing AliView"
+curl -L "$DOCKER" -o /tmp/aliview.run
+chmod +x /tmp/aliview.run
+sh /tmp/aliview.run
