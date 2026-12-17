@@ -82,6 +82,6 @@ snap install pycharm --classic
 
 echo "##########################################"
 echo "Installing AliView"
-curl -L "ALIVIEW" -o /tmp/aliview.run
+curl -L "$ALIVIEW" -o /tmp/aliview.run
 chmod +x /tmp/aliview.run
 sh /tmp/aliview.run
