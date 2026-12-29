@@ -100,6 +100,10 @@ To foster this spirit, we have implemented these guidelines:
 - The working language in the Zdouc Lab is English.
 - When conferring with colleagues, the language of choice should be English, to ensure that everyone feels included.
 
+### Smart Glasses Policy
+
+"Smart Glasses" (glasses with built-in recording function) are not permitted in our lab.
+
 ### AI Policy
 
 Over the last years, generative AI (genAI) has become a reality in an educational settings.
