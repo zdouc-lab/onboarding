@@ -23,7 +23,7 @@ It is structured to be followed from top to bottom.
 ### Infrastructure
 
 - Received a key to the lab.
-- Connected to Zdouc Lab Element chat.
+- Connected to Zdouc Lab Element/Matrix chat.
 - Discovered the monthly group meeting dates (in the `Meetings` room, in pinned messages)
 - Created a [GitHub Account](https://github.com/) and joined the [Zdouc Lab GitHub Organization](https://github.com/zdouc-lab).
 - Created a personal [lab notebook](../protocols/lab-notebook.md).
@@ -47,13 +47,13 @@ Specifically for **dry-lab** projects:
 
 ### Learning
 
-- Completed [NASA's Open Science 101 Training](https://science.nasa.gov/open-science/training/).
 - Completed [u:respect course](https://urespect.univie.ac.at/).
+- Completed [NASA's Open Science 101 Training](https://science.nasa.gov/open-science/training/).
+
 
 ### Project
 
 - Prepared project proposal/exposé, shared with Mitja, received feedback and approval.
-- Filled in [Data Management Plan](data_management_plan.md).
 - Registered the topic with the [Study office](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/master-pharmazie) and received approval (only for University of Vienna students).
 
 ## Project timeline
@@ -64,11 +64,9 @@ All projects in the Zdouc lab should follow this approximate timeline:
 2. Project proposal writing (first ~2 weeks)
 3. Project proposal discussion, approval
 4. Project work with weekly 1:1 meetings
-5. Midterm presentation
-6. Project work and thesis preparation, weekly 1:1 meeting
-7. Thesis draft submission (~3 weeks before project end)
-8. Thesis draft discussion (~2 weeks before end)
-9. Thesis submission, end of project
+5. Project work and thesis preparation, weekly 1:1 meeting
+6. Thesis draft submission, discussion (~3 weeks before project end)
+7. Thesis submission, end of project
 
 ## Project proposal
 
@@ -108,8 +106,6 @@ There are many resources available on the web, including from the [University of
 6. Submitted thesis for [examination](https://ssc-lebenswissenschaften.univie.ac.at/pharmazie/master-pharmazie), keeping to the described deadlines.
 7. After grading, registered for the defense date.
 8. Prepared a short presentation (max. 10 mins) about thesis, to be presented during defense (coordinate with Mitja)
-9. Prepared a debriefing document, describing location of resources created during thesis projects (e.g. data, isolates, strains, extracts)
-10. Were removed from ZdoucLab GitHub, Nanodash Space, and had their labbook archived. Were moved to "Alumni" on the ZdoucLab website
 
 ## Thesis Writing
 
